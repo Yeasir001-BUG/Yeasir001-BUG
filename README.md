@@ -14,5 +14,5 @@ I'm a Computer Engineering enthusiast and Tech Content Creator from Bangladesh, 
 - **Automation:** n8n
 
 ### 📫 Connect with me:
-- **YouTube:** [Yeasir tec & tips]( )
+- **YouTube:** [Yeasir tech]( )
 - **LinkedIn:** [Yeasir's LinkedIn](https://www.linkedin.com/in/yeasir-arafat-669125263/)
