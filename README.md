@@ -15,4 +15,4 @@ I'm a Computer Engineering enthusiast and Tech Content Creator from Bangladesh, 
 
 ### 📫 Connect with me:
 - **YouTube:** [Yeasir tech](https://www.youtube.com/channel/UCaZa4rknyS8uxIe8MDdArSw )
-- **LinkedIn:** [Yeasir's LinkedIn](www.linkedin.com/in/md-yeasir-arafat-oyone-669125263)
+- **LinkedIn:** [Yeasir's LinkedIn](https://www.linkedin.com/in/md-yeasir-arafat-oyone-669125263)
